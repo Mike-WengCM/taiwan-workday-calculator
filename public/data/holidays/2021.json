@@ -1,0 +1,112 @@
+{
+  "year": 2021,
+  "updatedAt": "2026-12-16",
+  "source": "行政院人事行政總處 政府行政機關辦公日曆表 (via TaiwanCalendar / data.gov.tw #14719)",
+  "days": {
+    "2021-01-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "開國紀念日"
+    },
+    "2021-02-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "調整放假"
+    },
+    "2021-02-11": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "農曆除夕"
+    },
+    "2021-02-12": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2021-02-13": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2021-02-14": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2021-02-15": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2021-02-16": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2021-02-20": {
+      "isHoliday": false,
+      "type": "makeup",
+      "name": "補行上班"
+    },
+    "2021-02-28": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "和平紀念日"
+    },
+    "2021-03-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2021-04-02": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2021-04-04": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "兒童節及民族掃墓節"
+    },
+    "2021-04-05": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2021-06-14": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "端午節"
+    },
+    "2021-09-11": {
+      "isHoliday": false,
+      "type": "makeup",
+      "name": "補行上班"
+    },
+    "2021-09-20": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "調整放假"
+    },
+    "2021-09-21": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "中秋節"
+    },
+    "2021-10-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "國慶日"
+    },
+    "2021-10-11": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2021-12-31": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    }
+  }
+}

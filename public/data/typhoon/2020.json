@@ -1,0 +1,348 @@
+{
+  "year": 2020,
+  "updatedAt": "2026-12-16T02:27:57.218Z",
+  "records": [
+    {
+      "date": "2020-05-22",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "茂林區",
+      "duration": "full",
+      "raw": "茂林區:今天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-22",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "桃源區",
+      "duration": "full",
+      "raw": "桃源區:今天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-22",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "那瑪夏區",
+      "duration": "full",
+      "raw": "那瑪夏區:今天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-22",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "屏東縣來義鄉來義國民小學",
+      "duration": "half",
+      "raw": "屏東縣來義鄉來義國民小學:今天下午停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-22",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "屏東縣春日鄉士文村",
+      "duration": "full",
+      "raw": "屏東縣春日鄉士文村:今天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-22",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "屏東縣獅子鄉丹路國民小學",
+      "duration": "half",
+      "raw": "屏東縣獅子鄉丹路國民小學:今天下午停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-22",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "屏東縣獅子鄉草埔國民小學",
+      "duration": "half",
+      "raw": "屏東縣獅子鄉草埔國民小學:今天下午停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-22",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "霧臺鄉",
+      "duration": "half",
+      "raw": "霧臺鄉:今天下午停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-23",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "茂林區",
+      "duration": "full",
+      "raw": "茂林區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-23",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "桃源區",
+      "duration": "full",
+      "raw": "桃源區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-23",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "那瑪夏區",
+      "duration": "full",
+      "raw": "那瑪夏區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-23",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "三地門鄉",
+      "duration": "full",
+      "raw": "三地門鄉:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-23",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "來義鄉",
+      "duration": "full",
+      "raw": "來義鄉:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-05-23",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "春日鄉",
+      "duration": "full",
+      "raw": "春日鄉:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10161"
+    },
+    {
+      "date": "2020-08-11",
+      "city": "澎湖縣",
+      "scopeType": "all",
+      "scope": "",
+      "duration": "half",
+      "raw": "今天上午停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10247"
+    },
+    {
+      "date": "2020-08-11",
+      "city": "金門縣",
+      "scopeType": "all",
+      "scope": "",
+      "duration": "full",
+      "raw": "今天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10247"
+    },
+    {
+      "date": "2020-08-27",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "六龜區",
+      "duration": "full",
+      "raw": "六龜區:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10259"
+    },
+    {
+      "date": "2020-08-27",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "甲仙區",
+      "duration": "full",
+      "raw": "甲仙區:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10259"
+    },
+    {
+      "date": "2020-08-27",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "茂林區",
+      "duration": "full",
+      "raw": "茂林區:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10259"
+    },
+    {
+      "date": "2020-08-27",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "桃源區",
+      "duration": "full",
+      "raw": "桃源區:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10259"
+    },
+    {
+      "date": "2020-08-27",
+      "city": "高雄市",
+      "scopeType": "partial",
+      "scope": "那瑪夏區",
+      "duration": "full",
+      "raw": "那瑪夏區:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10259"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "恆春鎮",
+      "duration": "full",
+      "raw": "恆春鎮:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10303"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "車城鄉",
+      "duration": "full",
+      "raw": "車城鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10303"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "滿州鄉",
+      "duration": "full",
+      "raw": "滿州鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10303"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "枋山鄉",
+      "duration": "full",
+      "raw": "枋山鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10303"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "獅子鄉",
+      "duration": "full",
+      "raw": "獅子鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10303"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "屏東縣",
+      "scopeType": "partial",
+      "scope": "牡丹鄉",
+      "duration": "full",
+      "raw": "牡丹鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10303"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "綠島鄉",
+      "duration": "full",
+      "raw": "綠島鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10303"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "蘭嶼鄉",
+      "duration": "full",
+      "raw": "蘭嶼鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10303"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "太麻里鄉",
+      "duration": "half",
+      "raw": "太麻里鄉:今天下午04:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10304"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "大武鄉",
+      "duration": "half",
+      "raw": "大武鄉:今天下午03:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10304"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "金峰鄉",
+      "duration": "half",
+      "raw": "金峰鄉:今天下午03:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10304"
+    },
+    {
+      "date": "2020-11-06",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "達仁鄉",
+      "duration": "half",
+      "raw": "達仁鄉:今天下午03:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10304"
+    },
+    {
+      "date": "2020-12-31",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "桃園市復興區三光國民小學",
+      "duration": "full",
+      "raw": "桃園市復興區三光國民小學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10524"
+    },
+    {
+      "date": "2020-12-31",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "桃園市復興區巴崚國民小學",
+      "duration": "full",
+      "raw": "桃園市復興區巴崚國民小學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10524"
+    },
+    {
+      "date": "2020-12-31",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "桃園市復興區立幼兒園華陵分班",
+      "duration": "full",
+      "raw": "桃園市復興區立幼兒園華陵分班:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10524"
+    },
+    {
+      "date": "2020-12-31",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "桃園市復興區光華國民小學",
+      "duration": "full",
+      "raw": "桃園市復興區光華國民小學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10524"
+    },
+    {
+      "date": "2020-12-31",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "桃園市復興區高義國民小學",
+      "duration": "full",
+      "raw": "桃園市復興區高義國民小學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=10524"
+    }
+  ]
+}

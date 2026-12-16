@@ -1,0 +1,77 @@
+{
+  "year": 2022,
+  "updatedAt": "2026-12-16",
+  "source": "行政院人事行政總處 政府行政機關辦公日曆表 (via TaiwanCalendar / data.gov.tw #14719)",
+  "days": {
+    "2022-01-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "開國紀念日"
+    },
+    "2022-01-22": {
+      "isHoliday": false,
+      "type": "makeup",
+      "name": "補行上班"
+    },
+    "2022-01-31": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "農曆除夕"
+    },
+    "2022-02-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2022-02-02": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2022-02-03": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2022-02-04": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "調整放假"
+    },
+    "2022-02-28": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "和平紀念日"
+    },
+    "2022-04-04": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "兒童節"
+    },
+    "2022-04-05": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "民族掃墓節"
+    },
+    "2022-06-03": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "端午節"
+    },
+    "2022-09-09": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2022-09-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "中秋節"
+    },
+    "2022-10-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "國慶日"
+    }
+  }
+}

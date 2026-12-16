@@ -1,0 +1,42 @@
+name: Sync DGPA Holiday & Typhoon Data
+
+on:
+  schedule:
+    # 每日台灣時間 06:30 與 21:30（對應 UTC 22:30 與 13:30）
+    - cron: '30 22 * * *'
+    - cron: '30 13 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Fetch and validate calendar & typhoon data
+        run: npm run sync-data
+
+      - name: Commit updated data if changed
+        run: |
+          if git status --porcelain public/data | grep -q .; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add public/data
+            git commit -m "chore(data): sync DGPA holiday and typhoon data [skip ci]"
+            git push
+          else
+            echo "No calendar or typhoon data changes detected."
+          fi

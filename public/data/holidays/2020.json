@@ -1,0 +1,112 @@
+{
+  "year": 2020,
+  "updatedAt": "2026-12-16",
+  "source": "行政院人事行政總處 政府行政機關辦公日曆表 (via TaiwanCalendar / data.gov.tw #14719)",
+  "days": {
+    "2020-01-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "開國紀念日"
+    },
+    "2020-01-23": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "調整放假"
+    },
+    "2020-01-24": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "農曆除夕"
+    },
+    "2020-01-25": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2020-01-26": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2020-01-27": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2020-01-28": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2020-01-29": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2020-02-15": {
+      "isHoliday": false,
+      "type": "makeup",
+      "name": "調整上班"
+    },
+    "2020-02-28": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "和平紀念日"
+    },
+    "2020-04-02": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2020-04-03": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "放假"
+    },
+    "2020-04-04": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "兒童節及民族掃墓節"
+    },
+    "2020-06-20": {
+      "isHoliday": false,
+      "type": "makeup",
+      "name": "調整上班"
+    },
+    "2020-06-25": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "端午節"
+    },
+    "2020-06-26": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "調整放假"
+    },
+    "2020-09-26": {
+      "isHoliday": false,
+      "type": "makeup",
+      "name": "調整上班"
+    },
+    "2020-10-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "中秋節"
+    },
+    "2020-10-02": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "調整放假"
+    },
+    "2020-10-09": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2020-10-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "國慶日"
+    }
+  }
+}

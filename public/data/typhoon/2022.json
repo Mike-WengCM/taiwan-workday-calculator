@@ -1,0 +1,411 @@
+{
+  "year": 2022,
+  "updatedAt": "2026-12-16T02:27:58.442Z",
+  "records": [
+    {
+      "date": "2022-09-02",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "新北市立平溪國民中學",
+      "duration": "half",
+      "raw": "新北市立平溪國民中學:今天中午12:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11084"
+    },
+    {
+      "date": "2022-09-02",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "新北市立德拉楠民族實驗小學",
+      "duration": "half",
+      "raw": "新北市立德拉楠民族實驗小學:今天中午12:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11084"
+    },
+    {
+      "date": "2022-09-03",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "瑞芳區",
+      "duration": "full",
+      "raw": "瑞芳區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11084"
+    },
+    {
+      "date": "2022-09-03",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "平溪區",
+      "duration": "full",
+      "raw": "平溪區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11084"
+    },
+    {
+      "date": "2022-09-03",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "雙溪區",
+      "duration": "full",
+      "raw": "雙溪區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11084"
+    },
+    {
+      "date": "2022-09-03",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "貢寮區",
+      "duration": "full",
+      "raw": "貢寮區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11084"
+    },
+    {
+      "date": "2022-09-03",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "復興區",
+      "duration": "half",
+      "raw": "復興區:今天下午03:30起已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11085"
+    },
+    {
+      "date": "2022-09-03",
+      "city": "新竹縣",
+      "scopeType": "partial",
+      "scope": "尖石鄉",
+      "duration": "half",
+      "raw": "尖石鄉:今天下午01:00起已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11085"
+    },
+    {
+      "date": "2022-09-03",
+      "city": "新竹縣",
+      "scopeType": "partial",
+      "scope": "五峰鄉",
+      "duration": "half",
+      "raw": "五峰鄉:今天下午01:00起已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11085"
+    },
+    {
+      "date": "2022-09-04",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "瑞芳區",
+      "duration": "full",
+      "raw": "瑞芳區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11085"
+    },
+    {
+      "date": "2022-09-04",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "平溪區",
+      "duration": "full",
+      "raw": "平溪區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11085"
+    },
+    {
+      "date": "2022-09-04",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "雙溪區",
+      "duration": "full",
+      "raw": "雙溪區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11085"
+    },
+    {
+      "date": "2022-09-04",
+      "city": "新北市",
+      "scopeType": "partial",
+      "scope": "貢寮區",
+      "duration": "full",
+      "raw": "貢寮區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11085"
+    },
+    {
+      "date": "2022-09-04",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "復興區",
+      "duration": "full",
+      "raw": "復興區:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11085"
+    },
+    {
+      "date": "2022-09-04",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "蘭嶼鄉",
+      "duration": "full",
+      "raw": "蘭嶼鄉:今天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11086"
+    },
+    {
+      "date": "2022-09-05",
+      "city": "苗栗縣",
+      "scopeType": "partial",
+      "scope": "南庄鄉東河村",
+      "duration": "full",
+      "raw": "南庄鄉東河村:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11086"
+    },
+    {
+      "date": "2022-09-05",
+      "city": "嘉義縣",
+      "scopeType": "partial",
+      "scope": "嘉義縣番路鄉大湖國民小學",
+      "duration": "full",
+      "raw": "嘉義縣番路鄉大湖國民小學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11086"
+    },
+    {
+      "date": "2022-09-12",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "桃園市復興區華陵里、三光里、高義里",
+      "duration": "half",
+      "raw": "桃園市復興區華陵里、三光里、高義里:今天下午03:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11097"
+    },
+    {
+      "date": "2022-09-13",
+      "city": "新竹縣",
+      "scopeType": "partial",
+      "scope": "尖石鄉秀巒國民小學",
+      "duration": "half",
+      "raw": "尖石鄉秀巒國民小學:今天上午11:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11099"
+    },
+    {
+      "date": "2022-09-18",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "臺東縣海端鄉利稻村",
+      "duration": "half",
+      "raw": "臺東縣海端鄉利稻村:今天中午12:00起已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-18",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "臺東縣海端鄉海端村新武",
+      "duration": "half",
+      "raw": "臺東縣海端鄉海端村新武:今天中午12:00起已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-18",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "臺東縣海端鄉霧鹿村",
+      "duration": "half",
+      "raw": "臺東縣海端鄉霧鹿村:今天中午12:00起已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-19",
+      "city": "花蓮縣",
+      "scopeType": "partial",
+      "scope": "玉里鎮",
+      "duration": "full",
+      "raw": "玉里鎮:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-19",
+      "city": "花蓮縣",
+      "scopeType": "partial",
+      "scope": "富里鄉",
+      "duration": "full",
+      "raw": "富里鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-19",
+      "city": "花蓮縣",
+      "scopeType": "partial",
+      "scope": "卓溪鄉",
+      "duration": "full",
+      "raw": "卓溪鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-19",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "關山鎮",
+      "duration": "full",
+      "raw": "關山鎮:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-19",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "鹿野鄉",
+      "duration": "full",
+      "raw": "鹿野鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-19",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "池上鄉",
+      "duration": "full",
+      "raw": "池上鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-19",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "海端鄉",
+      "duration": "full",
+      "raw": "海端鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-09-19",
+      "city": "臺東縣",
+      "scopeType": "partial",
+      "scope": "延平鄉",
+      "duration": "full",
+      "raw": "延平鄉:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11109"
+    },
+    {
+      "date": "2022-10-07",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣冬山鄉冬山國民小學",
+      "duration": "half",
+      "raw": "宜蘭縣冬山鄉冬山國民小學:今天下午04:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11124"
+    },
+    {
+      "date": "2022-10-07",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣立南澳高級中學(含夜間進修部)",
+      "duration": "half",
+      "raw": "宜蘭縣立南澳高級中學(含夜間進修部):今天下午停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11124"
+    },
+    {
+      "date": "2022-10-07",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣蘇澳鎮蓬萊國民小學",
+      "duration": "half",
+      "raw": "宜蘭縣蘇澳鎮蓬萊國民小學:今天下午停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11124"
+    },
+    {
+      "date": "2022-10-08",
+      "city": "花蓮縣",
+      "scopeType": "partial",
+      "scope": "秀林鄉和平村",
+      "duration": "full",
+      "raw": "秀林鄉和平村:明天已達停止上班及上課標準。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11124"
+    },
+    {
+      "date": "2022-10-17",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "桃園市復興區三光國民小學",
+      "duration": "full",
+      "raw": "桃園市復興區三光國民小學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11130"
+    },
+    {
+      "date": "2022-10-17",
+      "city": "桃園市",
+      "scopeType": "partial",
+      "scope": "桃園市復興區光華國民小學",
+      "duration": "full",
+      "raw": "桃園市復興區光華國民小學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11130"
+    },
+    {
+      "date": "2022-10-17",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣大同鄉大同國民小學樂水分校",
+      "duration": "full",
+      "raw": "宜蘭縣大同鄉大同國民小學樂水分校:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11130"
+    },
+    {
+      "date": "2022-10-17",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣大同鄉四季國民小學",
+      "duration": "full",
+      "raw": "宜蘭縣大同鄉四季國民小學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11130"
+    },
+    {
+      "date": "2022-10-17",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣大同鄉南山國民小學",
+      "duration": "full",
+      "raw": "宜蘭縣大同鄉南山國民小學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11130"
+    },
+    {
+      "date": "2022-10-17",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣立大同國民中學",
+      "duration": "full",
+      "raw": "宜蘭縣立大同國民中學:明天停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11130"
+    },
+    {
+      "date": "2022-10-31",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣大同鄉四季國民小學英士分校",
+      "duration": "half",
+      "raw": "宜蘭縣大同鄉四季國民小學英士分校:今天上午10:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11154"
+    },
+    {
+      "date": "2022-10-31",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣大同鄉寒溪國民小學",
+      "duration": "half",
+      "raw": "宜蘭縣大同鄉寒溪國民小學:今天下午01:30起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11154"
+    },
+    {
+      "date": "2022-10-31",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣立南澳高級中學(含夜間進修部)",
+      "duration": "half",
+      "raw": "宜蘭縣立南澳高級中學(含夜間進修部):今天下午02:30起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11154"
+    },
+    {
+      "date": "2022-10-31",
+      "city": "宜蘭縣",
+      "scopeType": "partial",
+      "scope": "宜蘭縣南澳鄉澳花國民小學",
+      "duration": "half",
+      "raw": "宜蘭縣南澳鄉澳花國民小學:今天中午12:00起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11154"
+    },
+    {
+      "date": "2022-10-31",
+      "city": "花蓮縣",
+      "scopeType": "partial",
+      "scope": "秀林鄉和平村",
+      "duration": "half",
+      "raw": "秀林鄉和平村:今天中午12:30起停止上班、停止上課。",
+      "sourceUrl": "https://www.dgpa.gov.tw/information?uid=374&pid=11154"
+    }
+  ]
+}

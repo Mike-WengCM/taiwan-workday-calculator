@@ -1,0 +1,82 @@
+{
+  "year": 2024,
+  "updatedAt": "2026-12-16",
+  "source": "行政院人事行政總處 政府行政機關辦公日曆表 (via TaiwanCalendar / data.gov.tw #14719)",
+  "days": {
+    "2024-01-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "開國紀念日"
+    },
+    "2024-02-08": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "小年夜"
+    },
+    "2024-02-09": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "農曆除夕"
+    },
+    "2024-02-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2024-02-11": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2024-02-12": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2024-02-13": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2024-02-14": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2024-02-17": {
+      "isHoliday": false,
+      "type": "makeup",
+      "name": "補行上班"
+    },
+    "2024-02-28": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "和平紀念日"
+    },
+    "2024-04-04": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "兒童節及民族掃墓節"
+    },
+    "2024-04-05": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2024-06-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "端午節"
+    },
+    "2024-09-17": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "中秋節"
+    },
+    "2024-10-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "國慶日"
+    }
+  }
+}

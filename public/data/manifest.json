@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "lastSyncedAt": "2026-12-16T10:28:01+08:00",
+  "holidayYears": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026,
+    2027
+  ],
+  "typhoonYears": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "sources": {
+    "holidays": "行政院人事行政總處 政府行政機關辦公日曆表 (data.gov.tw #14719 / TaiwanCalendar)",
+    "typhoon": "行政院人事行政總處 天然災害停止上班及上課公告 (TaiwanTyphoonDays / DGPA)"
+  }
+}

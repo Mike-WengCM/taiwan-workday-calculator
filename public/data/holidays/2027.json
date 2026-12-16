@@ -1,0 +1,127 @@
+{
+  "year": 2027,
+  "updatedAt": "2026-12-16",
+  "source": "行政院人事行政總處 政府行政機關辦公日曆表 (via TaiwanCalendar / data.gov.tw #14719)",
+  "days": {
+    "2027-01-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "開國紀念日"
+    },
+    "2027-02-04": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "小年夜"
+    },
+    "2027-02-05": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "農曆除夕"
+    },
+    "2027-02-06": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2027-02-07": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2027-02-08": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "春節"
+    },
+    "2027-02-09": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2027-02-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2027-02-28": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "和平紀念日"
+    },
+    "2027-03-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2027-04-04": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "兒童節"
+    },
+    "2027-04-05": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "清明節"
+    },
+    "2027-04-06": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2027-04-30": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2027-05-01": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "勞動節"
+    },
+    "2027-06-09": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "端午節"
+    },
+    "2027-09-15": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "中秋節"
+    },
+    "2027-09-28": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "孔子誕辰紀念日/教師節"
+    },
+    "2027-10-10": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "國慶日"
+    },
+    "2027-10-11": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2027-10-25": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "臺灣光復暨金門古寧頭大捷紀念日"
+    },
+    "2027-12-24": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    },
+    "2027-12-25": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "行憲紀念日"
+    },
+    "2027-12-31": {
+      "isHoliday": true,
+      "type": "national",
+      "name": "補假"
+    }
+  }
+}
