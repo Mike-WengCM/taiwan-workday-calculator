@@ -152,7 +152,7 @@ export function App() {
 
   return (
     <div
-      className={`min-h-screen ${
+      className={`min-h-screen print:min-h-0 print:bg-white print:text-slate-900 ${
         isDark ? 'bg-[#0e0e11] text-zinc-100' : 'bg-slate-100 text-slate-900'
       }`}
     >

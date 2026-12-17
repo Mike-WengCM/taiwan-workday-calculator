@@ -20,8 +20,10 @@
   }
 
   html,
-  body {
+  body,
+  #root {
     background: #ffffff !important;
     color: #0f172a !important;
+    min-height: auto !important;
   }
 }
