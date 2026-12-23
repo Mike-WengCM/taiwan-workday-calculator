@@ -37,6 +37,7 @@ export interface TyphoonYearFile {
 export interface DataManifest {
   schemaVersion: number;
   lastSyncedAt: string;
+  lastDataChangedAt?: string;
   holidayYears: number[];
   typhoonYears: number[];
   sources: {

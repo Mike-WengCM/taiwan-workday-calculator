@@ -27,6 +27,7 @@ async function main() {
   const maxHolidayYear = currentYear + 2;
   const holidayYears: number[] = [];
   let anyDataChanged = false;
+  let anyFetchSucceeded = false;
 
   console.log(`[sync-all] Syncing holidays (${START_YEAR}..${maxHolidayYear})...`);
   for (let year = START_YEAR; year <= maxHolidayYear; year++) {
@@ -37,6 +38,7 @@ async function main() {
     if (fetched) {
       const check = validateHolidayYear(fetched);
       if (check.ok) {
+        anyFetchSucceeded = true;
         // Only rewrite if days content changed, avoiding noisy timestamp diffs
         const sameDays = existing && JSON.stringify(existing.days) === JSON.stringify(fetched.days);
         if (!sameDays) {
@@ -86,6 +88,7 @@ async function main() {
 
       const check = validateTyphoonYear(fetched);
       if (check.ok) {
+        anyFetchSucceeded = true;
         const sameRecords = existing && JSON.stringify(existing.records) === JSON.stringify(fetched.records);
         if (!sameRecords) {
           await fs.writeFile(targetPath, JSON.stringify(fetched, null, 2) + '\n', 'utf-8');
@@ -122,9 +125,20 @@ async function main() {
   const manifestPath = path.join(OUT_DIR, 'manifest.json');
   const prevManifest = await readJsonSafe<DataManifest>(manifestPath);
 
+  const prevYearsSame =
+    prevManifest &&
+    JSON.stringify(prevManifest.holidayYears) === JSON.stringify(holidayYears) &&
+    JSON.stringify(prevManifest.typhoonYears) === JSON.stringify(typhoonYears);
+  const dataChanged = anyDataChanged || !prevYearsSame;
+
   const manifest: DataManifest = {
     schemaVersion: 1,
-    lastSyncedAt: prevManifest?.lastSyncedAt ?? nowTaipei,
+    // Always record the latest check time when remote sync succeeds,
+    // while keeping lastDataChangedAt strictly for actual content changes.
+    lastSyncedAt: anyFetchSucceeded || !prevManifest?.lastSyncedAt ? nowTaipei : prevManifest.lastSyncedAt,
+    lastDataChangedAt: dataChanged
+      ? nowTaipei
+      : (prevManifest?.lastDataChangedAt ?? prevManifest?.lastSyncedAt ?? nowTaipei),
     holidayYears,
     typhoonYears,
     sources: {
@@ -133,17 +147,10 @@ async function main() {
     },
   };
 
-  // Update lastSyncedAt when first created or any data changed
-  const prevYearsSame =
-    prevManifest &&
-    JSON.stringify(prevManifest.holidayYears) === JSON.stringify(holidayYears) &&
-    JSON.stringify(prevManifest.typhoonYears) === JSON.stringify(typhoonYears);
-  if (anyDataChanged || !prevYearsSame) {
-    manifest.lastSyncedAt = nowTaipei;
-  }
-
   await fs.writeFile(manifestPath, JSON.stringify(manifest, null, 2) + '\n', 'utf-8');
-  console.log(`[sync-all] Done! Holidays: ${holidayYears.join(', ')}; Typhoon: ${typhoonYears.join(', ')}`);
+  console.log(
+    `[sync-all] Done! Holidays: ${holidayYears.join(', ')}; Typhoon: ${typhoonYears.join(', ')}; Changed: ${dataChanged}`,
+  );
 }
 
 main().catch((err) => {

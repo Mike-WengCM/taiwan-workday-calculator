@@ -50,5 +50,11 @@ npm run build       # 建置 dist/ 靜態產物
 1. 於 GitHub Repository **Settings → Pages** 將 **Build and deployment → Source** 設為 **GitHub Actions**。
 2. 若希望排程自動提交更新後能順利執行，請確認 **Settings → Actions → General → Workflow permissions** 已勾選 **Read and write permissions**。
 3. 內建工作流程說明：
-   * `.github/workflows/sync-data.yml`：每日台灣時間 `06:30` 與 `21:30` 自動抓取最新人事總處日曆與颱風停班課資料（亦支援手動 `workflow_dispatch` 觸發），資料有異動時自動提交並觸發重新部署。
-   * `.github/workflows/deploy.yml`：執行單元測試、建置並發布至 GitHub Pages。
+   * `.github/workflows/sync-data.yml`：每日台灣時間 `06:30` 與 `21:30` 自動檢查最新人事總處日曆與颱風停班課資料（亦支援手動 `workflow_dispatch` 觸發）。每次排程檢查成功後皆會更新 `public/data/manifest.json` 的最後檢查時間（`lastSyncedAt`）並自動提交；實際資料內容異動時間另記錄於 `lastDataChangedAt`（滑鼠移至網頁上方最後檢查時間可查看）。
+   * `.github/workflows/deploy.yml`：於推送至 `main`／`master`，或 `sync-data.yml` 排程同步成功完成後（透過 `workflow_run`）自動觸發，執行單元測試、建置並發布至 GitHub Pages。
+
+---
+
+## 開發紀錄
+
+詳細版本變更與維護紀錄請參閱 [CHANGELOG.md](./CHANGELOG.md)。

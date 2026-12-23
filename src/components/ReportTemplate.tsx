@@ -557,7 +557,7 @@ export const ReportTemplate: React.FC<ReportTemplateProps> = ({
         )}
         <div>資料來源：{manifest.sources.holidays}；{manifest.sources.typhoon}</div>
         <div>
-          資料最後同步時間：{manifest.lastSyncedAt || '本機基準'}（涵蓋國定假日年度：{manifest.holidayYears.join('、')}）
+          資料最後檢查時間：{manifest.lastSyncedAt || '本機基準'}（涵蓋國定假日年度：{manifest.holidayYears.join('、')}）
         </div>
       </div>
     </div>

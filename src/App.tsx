@@ -171,8 +171,15 @@ export function App() {
               <p className={`text-xs ${isDark ? 'text-zinc-400' : 'text-slate-600'}`}>
                 基準：行政院人事行政總處辦公日曆表 ＋ 天然災害停班課紀錄
                 {manifest.lastSyncedAt && (
-                  <span className="ml-2 opacity-80">
-                    （同步時間：{manifest.lastSyncedAt.slice(0, 16).replace('T', ' ')}）
+                  <span
+                    className="ml-2 opacity-80"
+                    title={
+                      manifest.lastDataChangedAt
+                        ? `最近一次資料異動：${manifest.lastDataChangedAt.slice(0, 16).replace('T', ' ')}`
+                        : undefined
+                    }
+                  >
+                    （最後檢查：{manifest.lastSyncedAt.slice(0, 16).replace('T', ' ')}）
                   </span>
                 )}
               </p>
