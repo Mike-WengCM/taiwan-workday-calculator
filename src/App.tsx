@@ -172,14 +172,23 @@ export function App() {
                 基準：行政院人事行政總處辦公日曆表 ＋ 天然災害停班課紀錄
                 {manifest.lastSyncedAt && (
                   <span
-                    className="ml-2 opacity-80"
-                    title={
-                      manifest.lastDataChangedAt
-                        ? `最近一次資料異動：${manifest.lastDataChangedAt.slice(0, 16).replace('T', ' ')}`
-                        : undefined
-                    }
+                    tabIndex={0}
+                    className="relative group inline-block ml-2 cursor-help focus:outline-none"
                   >
-                    （最後檢查：{manifest.lastSyncedAt.slice(0, 16).replace('T', ' ')}）
+                    <span className="opacity-80 underline decoration-dotted underline-offset-4 group-hover:opacity-100 group-focus:opacity-100 transition-opacity">
+                      （最後檢查：{manifest.lastSyncedAt.slice(0, 16).replace('T', ' ')}）
+                    </span>
+                    <span
+                      role="tooltip"
+                      className={`pointer-events-none opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus:opacity-100 group-focus:visible transition-opacity duration-150 absolute left-0 top-full mt-1.5 z-20 whitespace-nowrap rounded-lg border px-2.5 py-1.5 text-[11px] font-normal shadow-lg ${
+                        isDark
+                          ? 'bg-zinc-900 border-zinc-700 text-zinc-200'
+                          : 'bg-slate-800 border-slate-700 text-white'
+                      }`}
+                    >
+                      最近一次資料異動：
+                      {(manifest.lastDataChangedAt ?? manifest.lastSyncedAt).slice(0, 16).replace('T', ' ')}
+                    </span>
                   </span>
                 )}
               </p>

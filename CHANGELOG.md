@@ -11,7 +11,8 @@
   * 修改 `scripts/sync-all.ts` 與 `src/types/calendar.ts`：只要排程成功連上遠端資料來源完成檢查，一律更新 `public/data/manifest.json` 的 `lastSyncedAt`（最後檢查時間），避免長時間無新公告時讓使用者誤以為排程未運作。
   * 新增選填欄位 `lastDataChangedAt`，保留最近一次實際假日或颱風資料內容異動的時間。
 * **介面與報表文字調整**：
-  * 將網頁標題列（`src/App.tsx`）與匯出報表頁尾（`src/components/ReportTemplate.tsx`）原「同步時間」／「資料最後同步時間」調整為「最後檢查」／「資料最後檢查時間」，並於網頁標題列加上滑鼠懸停提示（tooltip）顯示最近一次資料異動時間。
+  * 將網頁標題列（`src/App.tsx`）與匯出報表頁尾（`src/components/ReportTemplate.tsx`）原「同步時間」／「資料最後同步時間」調整為「最後檢查」／「資料最後檢查時間」。
+  * 網頁標題列的「最後檢查」加上虛線底線、`cursor-help` 游標提示與即時懸停提示框（tooltip），並支援在缺乏 `lastDataChangedAt` 時退回顯示 `lastSyncedAt`。
 * **修正排程更新後的自動部署觸發**：
   * 修改 `.github/workflows/deploy.yml`：新增 `workflow_run` 觸發條件，於 `Sync DGPA Holiday & Typhoon Data` 排程成功完成後自動拉取預設分支最新提交、執行單元測試並重新發布至 GitHub Pages（解決原本 `GITHUB_TOKEN` 與 `[skip ci]` 提交不會觸發部署工作流程的問題）。
 * **文件更新**：
